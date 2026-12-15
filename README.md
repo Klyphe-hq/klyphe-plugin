@@ -1,6 +1,6 @@
-# Klyphe for Claude, ChatGPT, Google Antigravity, and Gemini CLI
+# Klyphe for Claude, ChatGPT, Perplexity, Google Antigravity, Gemini CLI, and Grok
 
-Plan, draft and schedule a brand's social posts, see how they did, and draft WhatsApp templates and campaigns, from Claude, ChatGPT, Google Antigravity, or Gemini CLI. Klyphe's plugin connects your assistant to your Klyphe workspace and teaches it Klyphe's workflows.
+Plan, draft and schedule a brand's social posts, see how they did, and draft WhatsApp templates and campaigns, from Claude, ChatGPT, Perplexity, Google Antigravity, Gemini CLI, or Grok. Klyphe's plugin connects your assistant to your Klyphe workspace and teaches it Klyphe's workflows.
 
 - **Connector:** `https://mcp.klyphe.com/mcp`. You sign in with your Klyphe account the first time it's used.
 - **Channels:** Instagram, Facebook, YouTube and X posts, and WhatsApp templates and campaigns.
@@ -9,7 +9,10 @@ Plan, draft and schedule a brand's social posts, see how they did, and draft Wha
 ## Before you start
 
 - A [Klyphe](https://www.klyphe.com) workspace with at least one account connected.
-- A workspace owner switches channels on for your assistant in Klyphe, under **Settings › Connected assistants**: **Read** lets the assistant see a channel, **Draft** lets it make drafts.
+- A workspace owner sets this up in Klyphe, under **Settings › Connected assistants**:
+  - **Let your team connect AI apps** is on.
+  - **What they may use:** one set of channel switches for every AI app your team connects. **Read** lets the assistant see a channel, **Draft** lets it make drafts.
+  - An owner can block any app there. Nobody needs to approve an app first.
 - Your sign-in covers the channels that are on when you connect. If an owner switches a channel on later, connect Klyphe again in your assistant.
 
 ## Install
@@ -37,6 +40,10 @@ Then run `/mcp` and pick Klyphe to sign in.
 
 In ChatGPT, ask for what you want in your own words. The `/klyphe:...` commands in the Skills table are for Claude Code.
 
+### Perplexity
+
+In Perplexity, open **Plugins**, then **Add custom**, then **Import plugin from GitHub**, and paste `https://github.com/Klyphe-hq/klyphe-plugin`. Check that Klyphe's skills and connector are listed, then connect the Klyphe connector and sign in to your Klyphe account. Skills need a Perplexity plan that includes Perplexity Computer.
+
 ### Google Antigravity
 
 **Antigravity App / IDE:** once Klyphe is listed in the Antigravity Marketplace, open **Customizations › Marketplace**, add Klyphe, and sign in to your Klyphe account when prompted.
@@ -63,6 +70,10 @@ gemini extensions install https://github.com/Klyphe-hq/klyphe-plugin
 
 Then run `/mcp auth klyphe` inside Gemini CLI to sign in to Klyphe.
 
+### Grok
+
+In Grok, open **Settings**, then **Connect Apps**, then **Add a custom connector**. Name it Klyphe, paste `https://mcp.klyphe.com/mcp`, choose **Add MCP**, and sign in to your Klyphe account when Grok asks. Grok gets Klyphe's tools; the skills below aren't loaded in Grok, so ask for what you want in your own words.
+
 ## Check it works
 
 Ask your assistant: "List my Klyphe accounts."
@@ -73,7 +84,7 @@ Ask your assistant: "List my Klyphe accounts."
 | No accounts, and every channel listed as not switched on | An owner switches channels on under Settings › Connected assistants. If they're on already, connect Klyphe again. |
 | No accounts, and no channel listed as not switched on | Connect an account in Klyphe first. |
 | An account that needs reconnecting, or is missing permissions | Reconnect that account in Klyphe and allow what it asks. |
-| No answer from Klyphe, or a request to sign in | Sign-in didn't finish. In Claude Code, run `/mcp` and pick Klyphe. In Antigravity, run `/mcp` and select `klyphe` › **Authenticate** (or open **Customizations › Installed › MCP Servers** in the App). In Gemini CLI, run `/mcp auth klyphe`. In the Claude apps or ChatGPT, open the Klyphe connector and connect again. |
+| No answer from Klyphe, or a request to sign in | Sign-in didn't finish. In Claude Code, run `/mcp` and pick Klyphe. In Antigravity, run `/mcp` and select `klyphe` › **Authenticate** (or open **Customizations › Installed › MCP Servers** in the App). In Gemini CLI, run `/mcp auth klyphe`. In the Claude apps, ChatGPT, Perplexity or Grok, open the Klyphe connector and connect again. |
 
 ## Skills
 
@@ -117,9 +128,9 @@ Every tool is listed in [skills/using-klyphe/references/tools.md](skills/using-k
 
 ## Your data
 
-- The assistant sees only the channels an owner switched on for it, and acts as the person who signed in, with their role in Klyphe.
+- The assistant sees only the channels an owner switched on, and acts as the person who signed in, with their role in Klyphe.
 - Numbers are counts only: no comment text, no customers' names, phone numbers or messages.
-- An owner can switch an assistant's channels off, or revoke any person's access, in Klyphe under Settings › Connected assistants.
+- An owner can switch a channel off, block an app, switch off AI apps for the whole workspace, or revoke any person's connection, in Klyphe under Settings › Connected assistants.
 - What the assistant does with what it reads is covered by your assistant provider's terms. Klyphe's privacy policy: https://www.klyphe.com/privacy
 
 ## If something goes wrong
@@ -127,6 +138,7 @@ Every tool is listed in [skills/using-klyphe/references/tools.md](skills/using-k
 | The assistant says | What to do |
 |---|---|
 | "Klyphe isn't set up to let this assistant read …" or "No channel is switched on for this assistant in Klyphe." | An owner checks the switches under Settings › Connected assistants. If the channel is on, connect Klyphe again. If Settings shows "Not available yet", that channel isn't open to assistants yet. |
+| "… can't connect to this workspace: an owner has blocked this app, or switched off AI apps." | An owner checks **Settings › Connected assistants**: **Let your team connect AI apps** must be on, and the app must not be under **Blocked**. |
 | "Scheduling and publishing from the assistant is off." | Schedule the post in Klyphe. Drafts still work from the chat. |
 | "Too many requests to Klyphe this minute." | Wait a minute and try again. |
 | "Schedule at least 5 minutes ahead, or publish now." or "Schedule at most 75 days ahead." | Pick a time inside that window. |
