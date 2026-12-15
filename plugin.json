@@ -1,0 +1,51 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "klyphe",
+  "version": "0.3.2",
+  "description": "Plan, draft and review social posts, and draft WhatsApp templates and campaigns in Klyphe.",
+  "author": {
+    "name": "Klyphe",
+    "url": "https://www.klyphe.com"
+  },
+  "homepage": "https://www.klyphe.com",
+  "repository": "https://github.com/Klyphe-hq/klyphe-plugin",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "Instagram",
+    "Facebook",
+    "YouTube",
+    "X",
+    "WhatsApp",
+    "planning",
+    "scheduling"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Klyphe",
+        "shortDescription": "Plan social posts and WhatsApp",
+        "longDescription": "Klyphe connects ChatGPT to a Klyphe workspace. It works with Instagram, Facebook, YouTube, X and WhatsApp. It can read connected accounts, the Planner, best times and platform-provided metrics. It can draft social posts and schedule them after you say yes in chat. Publishing now is confirmed on Klyphe's card. It can draft WhatsApp templates for Meta review and WhatsApp campaign drafts for review on Klyphe's card. Template submissions require your yes in chat or on Klyphe's card. Campaign scheduling happens on Klyphe's card. The assistant does not send WhatsApp messages itself. Available actions depend on workspace settings and connected channels.",
+        "developerName": "Klyphe",
+        "category": "Productivity",
+        "capabilities": [
+          "Plan and draft social posts",
+          "Review posts and platform metrics",
+          "Schedule posts after your yes",
+          "Draft WhatsApp templates and campaigns"
+        ],
+        "websiteURL": "https://www.klyphe.com",
+        "supportURL": "[NEEDED: HTTPS support page URL]",
+        "privacyPolicyURL": "https://www.klyphe.com/privacy",
+        "termsOfServiceURL": "https://www.klyphe.com/terms",
+        "defaultPrompt": [
+          "Plan next week's posts for my connected accounts.",
+          "Show me how my Instagram posts did last week.",
+          "Draft WhatsApp templates for an upcoming promotion."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

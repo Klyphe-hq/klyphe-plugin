@@ -1,0 +1,15 @@
+{
+  "name": "klyphe-plugin",
+  "description": "Klyphe's plugin for Claude: a brand's social posts and WhatsApp in Klyphe.",
+  "owner": {
+    "name": "Klyphe",
+    "url": "https://www.klyphe.com"
+  },
+  "plugins": [
+    {
+      "name": "klyphe",
+      "source": "./",
+      "description": "Klyphe's connector and skills for planning, drafting and reviewing social posts, and drafting WhatsApp templates and campaigns."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "klyphe",
+  "displayName": "Klyphe",
+  "version": "0.3.2",
+  "description": "Plan, draft and schedule a brand's social posts in Klyphe, see how they did, and draft WhatsApp templates and campaigns. Covers Instagram, Facebook, YouTube and X posts and WhatsApp. Nothing goes out on its own: posts and WhatsApp templates are sent on the person's yes, and publishing now and WhatsApp campaigns are confirmed on Klyphe's card.",
+  "author": {
+    "name": "Klyphe",
+    "url": "https://www.klyphe.com"
+  },
+  "homepage": "https://www.klyphe.com",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "instagram",
+    "facebook",
+    "youtube",
+    "x",
+    "whatsapp",
+    "planner",
+    "scheduling"
+  ],
+  "icon": "assets/icon.png",
+  "privacyPolicyUrl": "https://www.klyphe.com/privacy",
+  "repository": "https://github.com/Klyphe-hq/klyphe-plugin"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "klyphe": {
+      "type": "http",
+      "url": "https://mcp.klyphe.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "klyphe",
+  "version": "0.3.2",
+  "description": "Plan, draft and schedule Instagram, Facebook, YouTube and X posts, review metrics, and draft WhatsApp templates and campaigns in Klyphe.",
+  "mcpServers": {
+    "klyphe": {
+      "type": "http",
+      "url": "https://mcp.klyphe.com/mcp"
+    }
+  }
+}

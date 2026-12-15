@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "klyphe",
+  "displayName": "Klyphe",
+  "version": "0.3.2",
+  "description": "Plan, draft and schedule Instagram, Facebook, YouTube and X posts, review metrics, and draft WhatsApp templates and campaigns in Klyphe.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Plan next week's posts for my connected accounts.",
+    "Show me how my Instagram posts did last week.",
+    "Draft WhatsApp templates for an upcoming promotion."
+  ],
+  "author": {
+    "name": "Klyphe",
+    "url": "https://www.klyphe.com"
+  },
+  "homepage": "https://www.klyphe.com",
+  "repository": "https://github.com/Klyphe-hq/klyphe-plugin",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "instagram",
+    "facebook",
+    "youtube",
+    "x",
+    "whatsapp",
+    "planning",
+    "scheduling"
+  ]
+}
