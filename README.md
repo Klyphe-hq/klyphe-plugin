@@ -1,6 +1,6 @@
-# Klyphe for Claude, ChatGPT, Perplexity, Google Antigravity, and Gemini CLI
+# Klyphe for Claude, ChatGPT, Perplexity, Google Antigravity, Gemini CLI, and Grok
 
-Plan, draft and schedule a brand's social posts, see how they did, and draft WhatsApp templates and campaigns, from Claude, ChatGPT, Perplexity, Google Antigravity, or Gemini CLI. Klyphe's plugin connects your assistant to your Klyphe workspace and teaches it Klyphe's workflows.
+Plan, draft and schedule a brand's social posts, see how they did, and draft WhatsApp templates and campaigns, from Claude, ChatGPT, Perplexity, Google Antigravity, Gemini CLI, or Grok. Klyphe's plugin connects your assistant to your Klyphe workspace and teaches it Klyphe's workflows.
 
 - **Connector:** `https://mcp.klyphe.com/mcp`. You sign in with your Klyphe account the first time it's used.
 - **Channels:** Instagram, Facebook, YouTube and X posts, and WhatsApp templates and campaigns.
@@ -9,7 +9,9 @@ Plan, draft and schedule a brand's social posts, see how they did, and draft Wha
 ## Before you start
 
 - A [Klyphe](https://www.klyphe.com) workspace with at least one account connected.
-- A workspace owner switches channels on for your assistant in Klyphe, under **Settings › Connected assistants**: **Read** lets the assistant see a channel, **Draft** lets it make drafts.
+- A workspace owner sets this up in Klyphe, under **Settings › Connected assistants**:
+  - **Allowed apps:** your assistant must be switched on. Claude and ChatGPT start on; Perplexity, Google Antigravity, Gemini CLI and Grok start off until an owner allows them.
+  - **What assistants may use:** one set of channel switches for every allowed app. **Read** lets the assistant see a channel, **Draft** lets it make drafts.
 - Your sign-in covers the channels that are on when you connect. If an owner switches a channel on later, connect Klyphe again in your assistant.
 
 ## Install
@@ -67,6 +69,10 @@ gemini extensions install https://github.com/Klyphe-hq/klyphe-plugin
 
 Then run `/mcp auth klyphe` inside Gemini CLI to sign in to Klyphe.
 
+### Grok
+
+In Grok, open **Settings**, then **Connect Apps**, then **Add a custom connector**. Name it Klyphe, paste `https://mcp.klyphe.com/mcp`, choose **Add MCP**, and sign in to your Klyphe account when Grok asks. Grok gets Klyphe's tools; the skills below aren't loaded in Grok, so ask for what you want in your own words.
+
 ## Check it works
 
 Ask your assistant: "List my Klyphe accounts."
@@ -77,7 +83,7 @@ Ask your assistant: "List my Klyphe accounts."
 | No accounts, and every channel listed as not switched on | An owner switches channels on under Settings › Connected assistants. If they're on already, connect Klyphe again. |
 | No accounts, and no channel listed as not switched on | Connect an account in Klyphe first. |
 | An account that needs reconnecting, or is missing permissions | Reconnect that account in Klyphe and allow what it asks. |
-| No answer from Klyphe, or a request to sign in | Sign-in didn't finish. In Claude Code, run `/mcp` and pick Klyphe. In Antigravity, run `/mcp` and select `klyphe` › **Authenticate** (or open **Customizations › Installed › MCP Servers** in the App). In Gemini CLI, run `/mcp auth klyphe`. In the Claude apps, ChatGPT or Perplexity, open the Klyphe connector and connect again. |
+| No answer from Klyphe, or a request to sign in | Sign-in didn't finish. In Claude Code, run `/mcp` and pick Klyphe. In Antigravity, run `/mcp` and select `klyphe` › **Authenticate** (or open **Customizations › Installed › MCP Servers** in the App). In Gemini CLI, run `/mcp auth klyphe`. In the Claude apps, ChatGPT, Perplexity or Grok, open the Klyphe connector and connect again. |
 
 ## Skills
 
@@ -121,9 +127,9 @@ Every tool is listed in [skills/using-klyphe/references/tools.md](skills/using-k
 
 ## Your data
 
-- The assistant sees only the channels an owner switched on for it, and acts as the person who signed in, with their role in Klyphe.
+- The assistant sees only the channels an owner switched on, and only if an owner allowed that assistant, and acts as the person who signed in, with their role in Klyphe.
 - Numbers are counts only: no comment text, no customers' names, phone numbers or messages.
-- An owner can switch an assistant's channels off, or revoke any person's access, in Klyphe under Settings › Connected assistants.
+- An owner can switch an assistant or a channel off, or revoke any person's access, in Klyphe under Settings › Connected assistants.
 - What the assistant does with what it reads is covered by your assistant provider's terms. Klyphe's privacy policy: https://www.klyphe.com/privacy
 
 ## If something goes wrong
