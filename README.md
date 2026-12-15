@@ -10,7 +10,7 @@ Plan, draft and schedule a brand's social posts, see how they did, and draft Wha
 
 - A [Klyphe](https://www.klyphe.com) workspace with at least one account connected.
 - A workspace owner sets this up in Klyphe, under **Settings › Connected assistants**:
-  - **Allowed apps:** your assistant must be switched on. Claude and ChatGPT start on; Perplexity, Google Antigravity, Gemini CLI and Grok start off until an owner allows them.
+  - **Allowed apps:** every assistant starts on, and an owner can switch any of them off. If your workspace switched channels on before an assistant was added to Klyphe, an owner allows that assistant once first.
   - **What assistants may use:** one set of channel switches for every allowed app. **Read** lets the assistant see a channel, **Draft** lets it make drafts.
 - Your sign-in covers the channels that are on when you connect. If an owner switches a channel on later, connect Klyphe again in your assistant.
 
