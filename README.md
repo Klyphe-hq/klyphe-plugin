@@ -1,6 +1,6 @@
-# Klyphe for Claude, ChatGPT, Google Antigravity, and Gemini CLI
+# Klyphe for Claude, ChatGPT, Perplexity, Google Antigravity, and Gemini CLI
 
-Plan, draft and schedule a brand's social posts, see how they did, and draft WhatsApp templates and campaigns, from Claude, ChatGPT, Google Antigravity, or Gemini CLI. Klyphe's plugin connects your assistant to your Klyphe workspace and teaches it Klyphe's workflows.
+Plan, draft and schedule a brand's social posts, see how they did, and draft WhatsApp templates and campaigns, from Claude, ChatGPT, Perplexity, Google Antigravity, or Gemini CLI. Klyphe's plugin connects your assistant to your Klyphe workspace and teaches it Klyphe's workflows.
 
 - **Connector:** `https://mcp.klyphe.com/mcp`. You sign in with your Klyphe account the first time it's used.
 - **Channels:** Instagram, Facebook, YouTube and X posts, and WhatsApp templates and campaigns.
@@ -36,6 +36,10 @@ Then run `/mcp` and pick Klyphe to sign in.
 **Until then, as a custom connector:** add `https://mcp.klyphe.com/mcp` as a custom MCP server, if your ChatGPT plan and workspace allow custom MCP servers. On a business workspace, an admin may need to add it or allow it. Sign in to Klyphe when it asks. A custom connector gives ChatGPT Klyphe's tools, and the eight skills below come with the listed plugin.
 
 In ChatGPT, ask for what you want in your own words. The `/klyphe:...` commands in the Skills table are for Claude Code.
+
+### Perplexity
+
+In Perplexity, open **Plugins**, then **Add custom**, then **Import plugin from GitHub**, and paste `https://github.com/Klyphe-hq/klyphe-plugin`. Check that Klyphe's skills and connector are listed, then connect the Klyphe connector and sign in to your Klyphe account. Skills need a Perplexity plan that includes Perplexity Computer.
 
 ### Google Antigravity
 
@@ -73,7 +77,7 @@ Ask your assistant: "List my Klyphe accounts."
 | No accounts, and every channel listed as not switched on | An owner switches channels on under Settings › Connected assistants. If they're on already, connect Klyphe again. |
 | No accounts, and no channel listed as not switched on | Connect an account in Klyphe first. |
 | An account that needs reconnecting, or is missing permissions | Reconnect that account in Klyphe and allow what it asks. |
-| No answer from Klyphe, or a request to sign in | Sign-in didn't finish. In Claude Code, run `/mcp` and pick Klyphe. In Antigravity, run `/mcp` and select `klyphe` › **Authenticate** (or open **Customizations › Installed › MCP Servers** in the App). In Gemini CLI, run `/mcp auth klyphe`. In the Claude apps or ChatGPT, open the Klyphe connector and connect again. |
+| No answer from Klyphe, or a request to sign in | Sign-in didn't finish. In Claude Code, run `/mcp` and pick Klyphe. In Antigravity, run `/mcp` and select `klyphe` › **Authenticate** (or open **Customizations › Installed › MCP Servers** in the App). In Gemini CLI, run `/mcp auth klyphe`. In the Claude apps, ChatGPT or Perplexity, open the Klyphe connector and connect again. |
 
 ## Skills
 
