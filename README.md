@@ -10,8 +10,9 @@ Plan, draft and schedule a brand's social posts, see how they did, and draft Wha
 
 - A [Klyphe](https://www.klyphe.com) workspace with at least one account connected.
 - A workspace owner sets this up in Klyphe, under **Settings › Connected assistants**:
-  - **Allowed apps:** every assistant starts on, and an owner can switch any of them off. If your workspace switched channels on before an assistant was added to Klyphe, an owner allows that assistant once first.
-  - **What assistants may use:** one set of channel switches for every allowed app. **Read** lets the assistant see a channel, **Draft** lets it make drafts.
+  - **Let your team connect AI apps** is on.
+  - **What they may use:** one set of channel switches for every AI app your team connects. **Read** lets the assistant see a channel, **Draft** lets it make drafts.
+  - An owner can block any app there. Nobody needs to approve an app first.
 - Your sign-in covers the channels that are on when you connect. If an owner switches a channel on later, connect Klyphe again in your assistant.
 
 ## Install
@@ -127,9 +128,9 @@ Every tool is listed in [skills/using-klyphe/references/tools.md](skills/using-k
 
 ## Your data
 
-- The assistant sees only the channels an owner switched on, and only if an owner allowed that assistant, and acts as the person who signed in, with their role in Klyphe.
+- The assistant sees only the channels an owner switched on, and acts as the person who signed in, with their role in Klyphe.
 - Numbers are counts only: no comment text, no customers' names, phone numbers or messages.
-- An owner can switch an assistant or a channel off, or revoke any person's access, in Klyphe under Settings › Connected assistants.
+- An owner can switch a channel off, block an app, switch off AI apps for the whole workspace, or revoke any person's connection, in Klyphe under Settings › Connected assistants.
 - What the assistant does with what it reads is covered by your assistant provider's terms. Klyphe's privacy policy: https://www.klyphe.com/privacy
 
 ## If something goes wrong
@@ -137,6 +138,7 @@ Every tool is listed in [skills/using-klyphe/references/tools.md](skills/using-k
 | The assistant says | What to do |
 |---|---|
 | "Klyphe isn't set up to let this assistant read …" or "No channel is switched on for this assistant in Klyphe." | An owner checks the switches under Settings › Connected assistants. If the channel is on, connect Klyphe again. If Settings shows "Not available yet", that channel isn't open to assistants yet. |
+| "… can't connect to this workspace: an owner has blocked this app, or switched off AI apps." | An owner checks **Settings › Connected assistants**: **Let your team connect AI apps** must be on, and the app must not be under **Blocked**. |
 | "Scheduling and publishing from the assistant is off." | Schedule the post in Klyphe. Drafts still work from the chat. |
 | "Too many requests to Klyphe this minute." | Wait a minute and try again. |
 | "Schedule at least 5 minutes ahead, or publish now." or "Schedule at most 75 days ahead." | Pick a time inside that window. |
