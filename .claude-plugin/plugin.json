@@ -21,5 +21,8 @@
   ],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.klyphe.com/privacy",
+  "termsOfServiceUrl": "https://www.klyphe.com/terms",
+  "supportUrl": "https://www.klyphe.com/faqs",
+  "documentationUrl": "https://github.com/Klyphe-hq/klyphe-plugin#readme",
   "repository": "https://github.com/Klyphe-hq/klyphe-plugin"
 }
