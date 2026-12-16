@@ -42,9 +42,7 @@
           "Plan next week's posts for my connected accounts.",
           "Show me how my Instagram posts did last week.",
           "Draft WhatsApp templates for an upcoming promotion."
-        ],
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
+        ]
       }
     }
   }
