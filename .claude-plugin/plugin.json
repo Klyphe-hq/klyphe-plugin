@@ -19,7 +19,7 @@
     "planner",
     "scheduling"
   ],
-  "icon": "assets/icon.png",
+  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.klyphe.com/privacy",
   "repository": "https://github.com/Klyphe-hq/klyphe-plugin"
 }

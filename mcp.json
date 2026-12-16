@@ -3,20 +3,7 @@
   "mcpServers": {
     "klyphe": {
       "type": "streamable-http",
-      "url": "https://mcp.klyphe.com/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "authorizationUrl": "https://api.klyphe.com/oauth/authorize",
-            "tokenUrl": "https://api.klyphe.com/oauth/token",
-            "client": {
-              "mode": "dcr"
-            },
-            "registrationUrl": "https://api.klyphe.com/oauth/register"
-          }
-        }
-      }
+      "url": "https://mcp.klyphe.com/mcp"
     }
   }
 }
