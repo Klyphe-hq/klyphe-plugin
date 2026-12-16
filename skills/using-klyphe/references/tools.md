@@ -55,14 +55,14 @@ Every one of these only prepares the step, except `confirm_scheduled_posts` and 
 
 | Tool | What it does | Effect | Main inputs |
 |---|---|---|---|
-| `schedule_post` | **Schedule a post.** Prepares scheduling a draft or moving a scheduled post to a time (ISO with offset), 5 minutes to 75 days ahead. | Prepares a card | `post_id`, `when` |
-| `schedule_posts` | **Schedule several posts.** Prepares scheduling several drafts at once (up to 50), each at its own time (ISO with offset), 5 minutes to 75 days ahead. | Prepares a card | `posts` |
+| `prepare_schedule_post` | **Prepare to schedule a post.** Prepares scheduling a draft or moving a scheduled post to a time (ISO with offset), 5 minutes to 75 days ahead. | Prepares a card | `post_id`, `when` |
+| `prepare_schedule_posts` | **Prepare to schedule several posts.** Prepares scheduling several drafts at once (up to 50), each at its own time (ISO with offset), 5 minutes to 75 days ahead. | Prepares a card | `posts` |
 | `confirm_scheduled_posts` | **Schedule posts the person said yes to.** Schedules posts (up to 50), each for the version and time the person said yes to in this chat or ticked on Klyphe's card. | Changes | `posts` |
 | `unschedule_post` | **Unschedule a post.** Turns a scheduled post back into a draft, so it won't go out at its time. | Changes | `post_id` |
-| `publish_post` | **Publish a post now.** Prepares publishing a draft or a scheduled post now. | Prepares a card | `post_id` |
-| `retry_post` | **Try a failed post again.** Prepares trying again on one account where the post failed (target id from get_post). | Prepares a card | `post_id`, `target_id` |
-| `edit_published_post` | **Edit a published post.** Prepares changing a published post on its network where the network allows it: a Facebook or X post's text (X within an hour), or a YouTube video's title or description. | Prepares a card | `post_id`, `target_id` (+3 optional) |
-| `delete_published_post` | **Delete a published post.** Prepares deleting a published post from its network where Klyphe can. | Prepares a card | `post_id`, `target_id` |
+| `prepare_publish_post` | **Prepare to publish a post now.** Prepares publishing a draft or a scheduled post now. | Prepares a card | `post_id` |
+| `prepare_retry_post` | **Prepare to retry a failed post.** Prepares trying again on one account where the post failed (target id from get_post). | Prepares a card | `post_id`, `target_id` |
+| `prepare_edit_published_post` | **Prepare an edit to a published post.** Prepares changing a published post on its network where the network allows it: a Facebook or X post's text (X within an hour), or a YouTube video's title or description. | Prepares a card | `post_id`, `target_id` (+3 optional) |
+| `prepare_delete_published_post` | **Prepare to delete a published post.** Prepares deleting a published post from its network where Klyphe can. | Prepares a card | `post_id`, `target_id` |
 
 ## Numbers
 

@@ -26,7 +26,7 @@ argument-hint: "[product name or SKU]"
 5. **Create it** with `create_post_draft` and show it once with `preview_post`.
 6. **To schedule**, call `check_post`, ask once with its time, accounts and
    anything it asks you to show, and call `confirm_scheduled_posts` on a yes.
-   Publishing now is confirmed on Klyphe's card (`publish_post`).
+   Publishing now is confirmed on Klyphe's card (`prepare_publish_post`).
 
 ## Output
 
