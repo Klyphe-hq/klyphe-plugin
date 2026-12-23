@@ -4,6 +4,7 @@
   "displayName": "Klyphe",
   "version": "0.3.2",
   "description": "Plan, draft and schedule Instagram, Facebook, YouTube and X posts, review metrics, and draft WhatsApp templates and campaigns in Klyphe.",
+  "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Plan next week's posts for my connected accounts.",
     "Show me how my Instagram posts did last week.",
